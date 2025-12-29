@@ -1,0 +1,42 @@
+[
+    {
+        "date": "2025-05-19 20:36:35",
+        "productivity_score": 76.08453536446117,
+        "task_completion_rate": 94.11764705882352,
+        "avg_response_time": 1.6113937602323645,
+        "task_automation_score": 84.15224913494808,
+        "integration_score": 80,
+        "ml_adaptation_score": 90,
+        "personalized_assistance_score": 85
+    },
+    {
+        "date": "2025-05-20 06:44:44",
+        "productivity_score": 76.10128644205706,
+        "task_completion_rate": 94.11764705882352,
+        "avg_response_time": 1.4438829842735739,
+        "task_automation_score": 84.15224913494808,
+        "integration_score": 80,
+        "ml_adaptation_score": 90,
+        "personalized_assistance_score": 85
+    },
+    {
+        "date": "2025-05-30 09:56:08",
+        "productivity_score": 76.0916700067817,
+        "task_completion_rate": 94.11764705882352,
+        "avg_response_time": 1.540047337027157,
+        "task_automation_score": 84.15224913494808,
+        "integration_score": 80,
+        "ml_adaptation_score": 90,
+        "personalized_assistance_score": 85
+    },
+    {
+        "date": "2025-05-30 09:56:46",
+        "productivity_score": 79.34424689797794,
+        "task_completion_rate": 100.0,
+        "avg_response_time": 1.5575310202205883,
+        "task_automation_score": 95.0,
+        "integration_score": 80,
+        "ml_adaptation_score": 90,
+        "personalized_assistance_score": 85
+    }
+]
